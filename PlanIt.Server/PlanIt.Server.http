@@ -1,0 +1,6 @@
+@PlanIt.Server_HostAddress = http://localhost:5261
+
+GET {{PlanIt.Server_HostAddress}}/User/
+Accept: application/json
+
+###

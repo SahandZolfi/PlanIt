@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PlanIt.Server", "PlanIt.Server\PlanIt.Server.csproj", "{1625CD23-1C42-42A0-A8B9-705D7EFD2A02}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "PlanIt.Presentation", "PlanIt.Presentation", "{8E047253-CF0D-4C0D-9902-F3E234794824}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "PlanIt.Infrastructure", "PlanIt.Infrastructure", "{A33C84EF-6BB2-4BA4-9BAA-C52E26B56985}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "PlanIt.Core", "PlanIt.Core", "{B30E575D-5118-4122-B9E1-29EC59C987EB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PlanIt.Domain", "PlanIt.Domain\PlanIt.Domain.csproj", "{5845DFC2-77D0-4119-8AFF-D0E5CC8640BA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PlanIt.Persistence", "PlanIt.Persistence\PlanIt.Persistence.csproj", "{E209D7C3-89DD-4316-B278-DA3DA270B2C1}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PlanIt.Application", "PlanIt.Application\PlanIt.Application.csproj", "{37B9C478-B60C-4254-8C03-926F4BA52273}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PlanIt.Common", "PlanIt.Common\PlanIt.Common.csproj", "{27512D50-B5B5-4E1E-B615-CF931D66391A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1625CD23-1C42-42A0-A8B9-705D7EFD2A02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1625CD23-1C42-42A0-A8B9-705D7EFD2A02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1625CD23-1C42-42A0-A8B9-705D7EFD2A02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1625CD23-1C42-42A0-A8B9-705D7EFD2A02}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5845DFC2-77D0-4119-8AFF-D0E5CC8640BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5845DFC2-77D0-4119-8AFF-D0E5CC8640BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5845DFC2-77D0-4119-8AFF-D0E5CC8640BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5845DFC2-77D0-4119-8AFF-D0E5CC8640BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E209D7C3-89DD-4316-B278-DA3DA270B2C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E209D7C3-89DD-4316-B278-DA3DA270B2C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E209D7C3-89DD-4316-B278-DA3DA270B2C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E209D7C3-89DD-4316-B278-DA3DA270B2C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{37B9C478-B60C-4254-8C03-926F4BA52273}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37B9C478-B60C-4254-8C03-926F4BA52273}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37B9C478-B60C-4254-8C03-926F4BA52273}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37B9C478-B60C-4254-8C03-926F4BA52273}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27512D50-B5B5-4E1E-B615-CF931D66391A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27512D50-B5B5-4E1E-B615-CF931D66391A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27512D50-B5B5-4E1E-B615-CF931D66391A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27512D50-B5B5-4E1E-B615-CF931D66391A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1625CD23-1C42-42A0-A8B9-705D7EFD2A02} = {8E047253-CF0D-4C0D-9902-F3E234794824}
+		{5845DFC2-77D0-4119-8AFF-D0E5CC8640BA} = {B30E575D-5118-4122-B9E1-29EC59C987EB}
+		{E209D7C3-89DD-4316-B278-DA3DA270B2C1} = {A33C84EF-6BB2-4BA4-9BAA-C52E26B56985}
+		{37B9C478-B60C-4254-8C03-926F4BA52273} = {B30E575D-5118-4122-B9E1-29EC59C987EB}
+		{27512D50-B5B5-4E1E-B615-CF931D66391A} = {B30E575D-5118-4122-B9E1-29EC59C987EB}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EA2AC5D2-2EB3-49C5-9D0C-66111C9DD6A6}
+	EndGlobalSection
+EndGlobal
